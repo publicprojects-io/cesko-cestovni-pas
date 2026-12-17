@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:cesko_cestovni_pas, "~> 0.1.0"}
+    {:cesko_cestovni_pas, "~> 0.1.1"}
   ]
 end
 ```

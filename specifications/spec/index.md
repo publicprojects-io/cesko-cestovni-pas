@@ -1,7 +1,7 @@
 ---
 title: "Specification: Czech Passport Number (Czech Republic)"
 identifier: cesko-cestovni-pas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Czech Passport Number — Cestovní pas |
 | Country | Czech Republic (Česko), ISO 3166 code `CZ` |
 | Slug | `cesko-cestovni-pas` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`cesko-cestovni-pas`](https://github.com/publicprojects-io/cesko-cestovni-pas/tree/main/implementations/rust) (Rust) |
 

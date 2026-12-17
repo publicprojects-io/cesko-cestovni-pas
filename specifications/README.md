@@ -1,7 +1,7 @@
 ---
 title: "cesko-cestovni-pas-with-specifications"
 identifier: cesko-cestovni-pas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

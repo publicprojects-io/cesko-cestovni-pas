@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Czech Passport Number (Czech Republic)"
 identifier: cesko-cestovni-pas
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `cesko-cestovni-pas` of `generator/defs/cesko-cestovni-pas/defs/rust.rs` in the Rust
+The reference implementation is section `cesko-cestovni-pas` of `cesko-cestovni-pas/defs/rust.rs` in the Rust
 generator, emitted as the crate [`cesko-cestovni-pas`](https://github.com/publicprojects-io/cesko-cestovni-pas/tree/main/implementations/rust).
