@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "cesko-cestovni-pas"
+crate = "cesko-cestovni-pas"
+owner_team = "publicprojects-io/cesko-cestovni-pas-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Česko"
+name_en = "Czech Republic"
+iso = "CZ"
+
+[identifier]
+name = "Cestovní pas"
+name_en = "Czech Passport Number"
+reference_title = "Czech passport"
+reference_url = "https://en.wikipedia.org/wiki/Czech_passport"
+description = "Usually an eight-digit number (sometimes longer) printed on the data page of the biometric Czech passport issued by the Ministry of the Interior."
+where_found = "Czech passport (cestovní pas) issued by the Ministry of the Interior of the Czech Republic."
+format = "usually 8 digits, sometimes longer, issued by the Ministry of the Interior."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

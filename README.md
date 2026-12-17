@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/cesko-cestovni-pas-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/cesko-cestovni-pas-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/cesko-cestovni-pas-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Czech passport](https://en.wikipedia.org/wiki/Czech_passport)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`cesko-cestovni-pas-c`](cesko-cestovni-pas-c/) | [README](cesko-cestovni-pas-c/README.md) | [spec](cesko-cestovni-pas-c/spec/index.md) |
-| C++ | [`cesko-cestovni-pas-cpp`](cesko-cestovni-pas-cpp/) | [README](cesko-cestovni-pas-cpp/README.md) | [spec](cesko-cestovni-pas-cpp/spec/index.md) |
-| C# | [`cesko-cestovni-pas-csharp`](cesko-cestovni-pas-csharp/) | [README](cesko-cestovni-pas-csharp/README.md) | [spec](cesko-cestovni-pas-csharp/spec/index.md) |
-| Elixir | [`cesko-cestovni-pas-elixir`](cesko-cestovni-pas-elixir/) | [README](cesko-cestovni-pas-elixir/README.md) | [spec](cesko-cestovni-pas-elixir/spec/index.md) |
-| Go | [`cesko-cestovni-pas-go`](cesko-cestovni-pas-go/) | [README](cesko-cestovni-pas-go/README.md) | [spec](cesko-cestovni-pas-go/spec/index.md) |
-| Java | [`cesko-cestovni-pas-java`](cesko-cestovni-pas-java/) | [README](cesko-cestovni-pas-java/README.md) | [spec](cesko-cestovni-pas-java/spec/index.md) |
-| JavaScript | [`cesko-cestovni-pas-javascript`](cesko-cestovni-pas-javascript/) | [README](cesko-cestovni-pas-javascript/README.md) | [spec](cesko-cestovni-pas-javascript/spec/index.md) |
-| Kotlin | [`cesko-cestovni-pas-kotlin`](cesko-cestovni-pas-kotlin/) | [README](cesko-cestovni-pas-kotlin/README.md) | [spec](cesko-cestovni-pas-kotlin/spec/index.md) |
-| PHP | [`cesko-cestovni-pas-php`](cesko-cestovni-pas-php/) | [README](cesko-cestovni-pas-php/README.md) | [spec](cesko-cestovni-pas-php/spec/index.md) |
-| Python | [`cesko-cestovni-pas-python`](cesko-cestovni-pas-python/) | [README](cesko-cestovni-pas-python/README.md) | [spec](cesko-cestovni-pas-python/spec/index.md) |
-| Ruby | [`cesko-cestovni-pas-ruby`](cesko-cestovni-pas-ruby/) | [README](cesko-cestovni-pas-ruby/README.md) | [spec](cesko-cestovni-pas-ruby/spec/index.md) |
-| Rust | [`cesko-cestovni-pas-rust`](cesko-cestovni-pas-rust/) | [README](cesko-cestovni-pas-rust/README.md) | [spec](cesko-cestovni-pas-rust/spec/index.md) |
-| Swift | [`cesko-cestovni-pas-swift`](cesko-cestovni-pas-swift/) | [README](cesko-cestovni-pas-swift/README.md) | [spec](cesko-cestovni-pas-swift/spec/index.md) |
-| TypeScript | [`cesko-cestovni-pas-typescript`](cesko-cestovni-pas-typescript/) | [README](cesko-cestovni-pas-typescript/README.md) | [spec](cesko-cestovni-pas-typescript/spec/index.md) |
-| Zig | [`cesko-cestovni-pas-zig`](cesko-cestovni-pas-zig/) | [README](cesko-cestovni-pas-zig/README.md) | [spec](cesko-cestovni-pas-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/cesko-cestovni-pas`](https://github.com/publicprojects-io/cesko-cestovni-pas),
+administered by the `publicprojects-io/cesko-cestovni-pas-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
